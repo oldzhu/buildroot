@@ -547,6 +547,7 @@ define HOST_QEMU_CONFIGURE_CMDS
 		--disable-png \
 		--disable-vnc-sasl \
 		--enable-debug \
+		--disable-xen \
 		--enable-slirp \
 		--enable-tools \
 		--disable-guest-agent \
