@@ -1246,6 +1246,7 @@ F:	package/perl*
 F:	package/pkg-hare.mk
 F:	package/pkg-perl.mk
 F:	package/pkg-luarocks.mk
+F:	package/prosody/
 F:	package/quickjs/
 F:	package/rings/
 F:	package/scdoc/
@@ -3360,7 +3361,6 @@ F:	package/mpdecimal/
 F:	package/msmtp/
 F:	package/musl/
 F:	package/musl-fts/
-F:	package/ne10/
 F:	package/nodejs/
 F:	package/pkg-python.mk
 F:	package/pkg-autotools.mk
