@@ -7,9 +7,22 @@
 TCL_VERSION_MAJOR = 9.0
 TCL_VERSION = $(TCL_VERSION_MAJOR).3
 TCL_SOURCE = tcl$(TCL_VERSION)-src.tar.gz
-TCL_SITE = http://downloads.sourceforge.net/project/tcl/Tcl/$(TCL_VERSION)
-TCL_LICENSE = TCL
-TCL_LICENSE_FILES = license.terms
+TCL_SITE = https://downloads.sourceforge.net/project/tcl/Tcl/$(TCL_VERSION)
+TCL_LICENSE = TCL, Unlicense
+TCL_LICENSE_FILES = \
+	license.terms \
+	libtommath/LICENSE \
+	pkgs/itcl4.3.5/license.terms \
+	pkgs/tdbc1.1.13/license.terms \
+	pkgs/thread3.0.4/license.terms \
+	$(if $(BR2_PACKAGE_MARIADB),pkgs/tdbcmysql1.1.13/license.terms) \
+	$(if $(BR2_PACKAGE_POSTGRESQL),pkgs/tdbcpostgres1.1.13/license.terms) \
+	$(if $(BR2_PACKAGE_SQLITE),pkgs/tdbcsqlite3-1.1.13/license.terms)
+HOST_TCL_LICENSE_FILES = \
+	license.terms \
+	libtommath/LICENSE \
+	pkgs/itcl4.3.5/license.terms \
+	pkgs/thread3.0.4/license.terms
 TCL_CPE_ID_VENDOR = tcl
 TCL_SUBDIR = unix
 TCL_INSTALL_STAGING = YES
@@ -18,12 +31,14 @@ TCL_AUTORECONF = YES
 TCL_CONF_OPTS = \
 	--disable-symbols \
 	--disable-langinfo \
-	--disable-framework
+	--disable-framework \
+	--with-system-libtommath
 
 HOST_TCL_CONF_OPTS = \
 	--disable-symbols \
 	--disable-langinfo \
-	--disable-framework
+	--disable-framework \
+	--with-system-libtommath
 
 # I haven't found a good way to force pkgs to not build
 # or configure without just removing the entire pkg directory.
@@ -79,9 +94,10 @@ TCL_DEPENDENCIES = $(if $(BR2_PACKAGE_SQLITE),sqlite) \
 	$(if $(BR2_PACKAGE_MARIADB),mariadb) \
 	$(if $(BR2_PACKAGE_POSTGRESQL),postgresql) \
 	host-tcl \
+	libtommath \
 	zlib
 
-HOST_TCL_DEPENDENCIES = host-zlib
+HOST_TCL_DEPENDENCIES = host-libtommath host-zlib
 
 $(eval $(autotools-package))
 $(eval $(host-autotools-package))
