@@ -1364,6 +1364,7 @@ F:	package/minicom/
 F:	package/mongoose/
 F:	package/mmc-utils/
 F:	package/nfs-utils/
+F:	package/nvme/
 F:	package/putty/
 F:	package/python-libconf/
 F:	package/python-uvloop/
@@ -1803,6 +1804,10 @@ F:	package/rabbitmq-c/
 N:	José Luis Salvador Rufo <salvador.joseluis@gmail.com>
 F:	package/zfs/
 F:	support/testing/tests/package/test_zfs.py
+
+N:	Josef Schlehofer <pepe.schlehofer@gmail.com>
+F:	board/cznic/turris-omnia/
+F:	configs/cznic_turris_omnia_defconfig
 
 N:	Joseph Kogut <joseph.kogut@gmail.com>
 F:	package/at-spi2-core/
