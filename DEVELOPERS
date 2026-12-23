@@ -1392,9 +1392,18 @@ F:	package/vim/
 F:	package/wilc-driver/
 F:	package/wireshark/
 F:	package/zlib-ng/
+F:	support/testing/tests/package/test_at.py
+F:	support/testing/tests/package/test_dash.py
+F:	support/testing/tests/package/test_dash/
+F:	support/testing/tests/package/test_libnss.py
+F:	support/testing/tests/package/test_nfs_utils.py
+F:	support/testing/tests/package/test_nfs_utils/
 F:	support/testing/tests/package/test_swugenerator.py
 F:	support/testing/tests/package/test_swupdate.py
 F:	support/testing/tests/package/test_swupdate/
+F:	support/testing/tests/package/test_util_linux.py
+F:	support/testing/tests/package/test_util_linux/
+F:	support/testing/tests/package/test_vim.py
 F:	toolchain/
 
 N:	Graeme Smecher <gsmecher@threespeedlogic.com>
@@ -2036,6 +2045,7 @@ F:	support/testing/tests/package/test_mdadm.py
 F:	support/testing/tests/package/test_mdadm/
 F:	support/testing/tests/package/test_micropython.py
 F:	support/testing/tests/package/test_micropython/
+F:	support/testing/tests/package/test_minisign.py
 F:	support/testing/tests/package/test_mosquitto.py
 F:	support/testing/tests/package/test_mtools.py
 F:	support/testing/tests/package/test_mtr.py
@@ -2138,6 +2148,9 @@ F:	support/testing/tests/package/test_zstd.py
 N:	Julien Viard de Galbert <julien@vdg.name>
 F:	package/dieharder/
 F:	package/easy-rsa/
+
+N:	Jun Yan <jerrysteve1101@gmail.com>
+F:	package/fastfetch/
 
 N:	Justin Maggard <jmaggard@netgear.com>
 F:	package/dtach/
@@ -2385,12 +2398,14 @@ F:	package/python-jc/
 F:	package/python-varlink/
 F:	package/python-waitress/
 F:	package/python-whitenoise/
+F:	support/testing/tests/package/test_python_dateutil.py
 F:	support/testing/tests/package/test_python_django.py
 F:	support/testing/tests/package/test_python_requests.py
 F:	support/testing/tests/package/test_python_varlink.py
 F:	support/testing/tests/package/test_python_varlink/
 F:	support/testing/tests/package/test_python_waitress.py
 F:	support/testing/tests/package/test_python_whitenoise.py
+F:	support/testing/tests/package/sample_python_dateutil.py
 F:	support/testing/tests/package/sample_python_django.py
 F:	support/testing/tests/package/sample_python_requests.py
 
