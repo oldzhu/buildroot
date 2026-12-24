@@ -1236,6 +1236,7 @@ F:	package/lua-inotify/
 F:	package/lpeg/
 F:	package/lpty/
 F:	package/lrandom/
+F:	package/lsb-release-minimal/
 F:	package/lsqlite3/
 F:	package/lua*
 F:	package/lynis/
@@ -1392,18 +1393,36 @@ F:	package/vim/
 F:	package/wilc-driver/
 F:	package/wireshark/
 F:	package/zlib-ng/
+F:	support/testing/tests/package/sample_python_libconf.py
 F:	support/testing/tests/package/test_at.py
+F:	support/testing/tests/package/test_bind.py
+F:	support/testing/tests/package/test_bind/
 F:	support/testing/tests/package/test_dash.py
 F:	support/testing/tests/package/test_dash/
+F:	support/testing/tests/package/test_erlang_jiffy.py
+F:	support/testing/tests/package/test_libfuse3.py
+F:	support/testing/tests/package/test_liblo.py
 F:	support/testing/tests/package/test_libnss.py
+F:	support/testing/tests/package/test_libnvme.py
+F:	support/testing/tests/package/test_libnvme/
+F:	support/testing/tests/package/test_minicom.py
+F:	support/testing/tests/package/test_minicom/
+F:	support/testing/tests/package/test_mmc_utils.py
 F:	support/testing/tests/package/test_nfs_utils.py
 F:	support/testing/tests/package/test_nfs_utils/
+F:	support/testing/tests/package/test_putty.py
+F:	support/testing/tests/package/test_python_libconf.py
+F:	support/testing/tests/package/test_qt5.py
+F:	support/testing/tests/package/test_qt5/
 F:	support/testing/tests/package/test_swugenerator.py
 F:	support/testing/tests/package/test_swupdate.py
 F:	support/testing/tests/package/test_swupdate/
+F:	support/testing/tests/package/test_udisks.py
+F:	support/testing/tests/package/test_udisks/
 F:	support/testing/tests/package/test_util_linux.py
 F:	support/testing/tests/package/test_util_linux/
 F:	support/testing/tests/package/test_vim.py
+F:	support/testing/tests/package/test_wireshark.py
 F:	toolchain/
 
 N:	Graeme Smecher <gsmecher@threespeedlogic.com>
@@ -2122,6 +2141,7 @@ F:	support/testing/tests/package/test_trace_cmd/
 F:	support/testing/tests/package/test_tree.py
 F:	support/testing/tests/package/test_unbound.py
 F:	support/testing/tests/package/test_unbound/
+F:	support/testing/tests/package/test_unionfs.py
 F:	support/testing/tests/package/test_usbip.py
 F:	support/testing/tests/package/test_usbip/
 F:	support/testing/tests/package/test_usbutils.py
@@ -3162,6 +3182,7 @@ F:	package/wolfssl/
 N:	Shubham Chakraborty <chakrabortyshubham66@gmail.com>
 F:	package/bash-completion/
 F:	package/ccache/
+F:	package/ccrypt/
 F:	package/dos2unix/
 F:	package/font-awesome/
 F:	package/htop/
@@ -3171,6 +3192,7 @@ F:	package/lsof/
 F:	package/pv/
 F:	package/screenfetch/
 F:	package/unrar/
+F:	package/which/
 F:	package/xterm/
 F:	package/zstd/
 
