@@ -146,6 +146,69 @@ endif
 
 comment "Legacy options removed in 2027.02"
 
+config BR2_PACKAGE_LIBMAD_OPTIMIZATION_DEFAULT
+	bool "libmad balanced optimization option removed"
+	select BR2_LEGACY
+	help
+	  libmad, since its switch to the CMake build system, no
+	  longer supports a balanced optimization mode. Choose between
+	  optimizing for speed or for accuracy instead.
+
+config BR2_PACKAGE_LIBMAD_SSO
+	bool "libmad subband synthesis optimization option removed"
+	select BR2_LEGACY
+	help
+	  libmad, since its switch to the CMake build system, no
+	  longer offers a separate option for the subband synthesis
+	  optimization. It is enabled when optimizing for speed.
+
+config BR2_PACKAGE_LIBMAD_STRICT_ISO
+	bool "libmad strict ISO/IEC interpretations option removed"
+	select BR2_LEGACY
+	help
+	  libmad, since its switch to the CMake build system, no
+	  longer offers an option for strict ISO/IEC interpretations.
+
+config BR2_PACKAGE_PYTHON_NETIFACES
+	bool "python-netifaces has been removed"
+	select BR2_LEGACY
+	help
+	  python-netifaces has been removed, as it is no longer
+	  maintained upstream (repository archived in 2021) and fails
+	  to build with recent compilers. Consider using python-ifaddr
+	  or python-psutil instead.
+
+config BR2_PACKAGE_PDMENU
+	bool "pdmenu has been removed"
+	select BR2_LEGACY
+	help
+	  pdmenu has been removed, as it is no longer maintained
+	  (last release in 2020) and its tarball can no longer be
+	  downloaded from upstream.
+
+config BR2_PACKAGE_MRAA
+	bool "mraa has been removed"
+	select BR2_LEGACY
+	help
+	  mraa has been removed, as the Intel Galileo/Edison boards it
+	  was mainly used for are long discontinued, and it has not
+	  seen a release since 2020.
+
+config BR2_PACKAGE_MADPLAY
+	bool "madplay has been removed"
+	select BR2_LEGACY
+	help
+	  madplay has been removed, as it is no longer maintained
+	  upstream (last release in 2004) and fails to build with
+	  recent compilers. Consider using mpg123 instead.
+
+config BR2_PACKAGE_LBREAKOUT2
+	bool "lbreakout2 has been removed"
+	select BR2_LEGACY
+	help
+	  lbreakout2 is no longer maintained upstream (last release in
+	  2015) and has been removed. Its successor is LBreakoutHD.
+
 config BR2_PACKAGE_MPD_LIBMMS
 	bool "MPD libmms plugin was removed"
 	select BR2_LEGACY
