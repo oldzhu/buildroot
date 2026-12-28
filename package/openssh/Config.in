@@ -9,7 +9,7 @@ config BR2_PACKAGE_OPENSSH
 	  connectivity tools. The standard 'ssh', 'sshd', 'scp', and
 	  friends.
 
-	  http://www.openssh.com/
+	  https://www.openssh.org
 
 if BR2_PACKAGE_OPENSSH
 
@@ -24,7 +24,7 @@ config BR2_PACKAGE_OPENSSH_SERVER
 	bool "server"
 	default y
 	help
-	  Server programs: sshd, sftp-server
+	  Server programs: sshd, sshd-session, sftp-server
 
 config BR2_PACKAGE_OPENSSH_KEY_UTILS
 	bool "key utilities"
