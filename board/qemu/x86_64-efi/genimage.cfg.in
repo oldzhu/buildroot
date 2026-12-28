@@ -9,7 +9,7 @@ image efi-part.vfat {
 		}
 	}
 
-	size = 16352K # 16MB - 32KB
+	size = 16352K # 16MiB - 32KiB
 }
 
 image disk.img {
@@ -19,7 +19,7 @@ image disk.img {
 
 	partition boot {
 		image = "efi-part.vfat"
-		partition-type-uuid = U
+		partition-type-uuid = uefi
 		offset = 32K
 		bootable = true
 	}

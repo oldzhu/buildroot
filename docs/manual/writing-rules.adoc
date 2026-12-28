@@ -195,8 +195,10 @@ image sdimage.img {
 * Allowed notations for +offset+ and +size+ options are: +G+, +M+, +K+
   (not +k+).  If it's not possible to express a precise byte count
   with notations above then use hexadecimal +0x+ prefix or, as last
-  chance, the byte count.  In comments instead use +GB+, +MB+, +KB+
-  (not +kb+) in place of +G+, +M+, +K+.
+  chance, the byte count.  In comments instead use the IEC units +GiB+,
+  +MiB+, +KiB+ in place of +G+, +M+, +K+, since these are multiples of
+  1024, while +GB+, +MB+, +KB+ are multiples of 1000. For example:
+  +size = 16M # 16MiB+.
 
 * Every +partition+ of a GPT image (e.g. +partition-table-type = gpt+) must
   explicitly set +partition-type-uuid+. It must not be double-quoted. Buildroot
@@ -213,14 +215,14 @@ image sdimage.img {
   supported by _genimage_, the full GUID must be written in lower-case letters.
   Some common shortcuts are as follows:
 
-** +U+ for the EFI System Partition (expanded to
+** +uefi+ for the EFI System Partition (expanded to
    +c12a7328-f81f-11d2-ba4b-00a0c93ec93b+ by _genimage_).
 
 ** +root-\{arch\}+ for the root filesystem partition, where +\{arch\}+ is the
    system architecture (for example +root-x86+, +root-x86-64+, +root-arm+, or
    +root-arm64+).
 
-** +L+ for other Linux filesystem partitions (expanded to
+** +linux+ for other Linux filesystem partitions (expanded to
    +0fc63daf-8483-4772-8e79-3d69d8477de4+ by _genimage_).
 
 

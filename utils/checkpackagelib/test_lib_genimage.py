@@ -10,7 +10,7 @@ CommentUnits = [
      []),
     ('good',
      'any',
-     '# 1MB - 8KB, 2 GB\n',
+     '# 1MiB - 8KiB, 2 GiB\n',
      []),
     ('no comment',
      'any',
@@ -24,21 +24,36 @@ CommentUnits = [
      'any',
      '\timage = "a#4M"\n',
      []),
+    ('SI unit',
+     'any',
+     '# 1MiB - 8KB\n',
+     [['any:1: use GiB, MiB or KiB in comments (url#writing-genimage-cfg)',
+       '# 1MiB - 8KB\n']]),
+    ('lower-case IEC unit',
+     'any',
+     '# 1 kiB free\n',
+     [['any:1: use GiB, MiB or KiB in comments (url#writing-genimage-cfg)',
+       '# 1 kiB free\n']]),
+    ('IEC unit without B',
+     'any',
+     '# 16Mi\n',
+     [['any:1: use GiB, MiB or KiB in comments (url#writing-genimage-cfg)',
+       '# 16Mi\n']]),
     ('lower-case',
      'any',
      '# 1 kB free\n',
-     [['any:1: use GB, MB or KB in comments (url#writing-genimage-cfg)',
+     [['any:1: use GiB, MiB or KiB in comments (url#writing-genimage-cfg)',
        '# 1 kB free\n']]),
     ('no B',
      'any',
      '\tsize = 1K # 16M\n',
-     [['any:1: use GB, MB or KB in comments (url#writing-genimage-cfg)',
+     [['any:1: use GiB, MiB or KiB in comments (url#writing-genimage-cfg)',
        '\tsize = 1K # 16M\n']]),
     ('mixed',
      'any',
-     '# 1MB + 16mb\n',
-     [['any:1: use GB, MB or KB in comments (url#writing-genimage-cfg)',
-       '# 1MB + 16mb\n']]),
+     '# 1MiB + 16mb\n',
+     [['any:1: use GiB, MiB or KiB in comments (url#writing-genimage-cfg)',
+       '# 1MiB + 16mb\n']]),
     ]
 
 
@@ -206,6 +221,14 @@ Filename = [
      'genimage/a.cfg',
      '',
      [['genimage/a.cfg:0: filename must begin with genimage (url#writing-genimage-cfg)']]),
+    ('genimage.cfg.in',
+     'board/x/genimage.cfg.in',
+     '',
+     []),
+    ('genimage.cfg.template',
+     'board/x/genimage.cfg.template_spl',
+     '',
+     []),
     ]
 
 
@@ -391,6 +414,14 @@ Indent = [
      '}\n'
      '}\n',
      []),
+    ('placeholder',
+     'any',
+     'image %IMAGE% {\n'
+     '\tfiles = {\n'
+     '\t\t#BOOT_FILES#\n'
+     '\t}\n'
+     '}\n',
+     []),
     ]
 
 
@@ -478,6 +509,10 @@ PartitionTypeUuidCase = [
      [['any:1: partition-type-uuid must be in lower-case (url#writing-genimage-cfg)',
        'partition-type-uuid = 2E54B353-1271-4842-806F-E436D6AF6985\n',
        '2e54b353-1271-4842-806f-e436d6af6985']]),
+    ('placeholder',
+     'any',
+     'partition-type-uuid = %PARTITION_TYPE%\n',
+     []),
     ]
 
 
@@ -551,6 +586,10 @@ PartitionTypeUuidShortcut = [
      'partition-type-uuid = b921b045-1df0-41c3-af44-4c6f280d3fae\n',
      [['any:1: use the root-arm64 shortcut for partition-type-uuid (url#writing-genimage-cfg)',
        'partition-type-uuid = b921b045-1df0-41c3-af44-4c6f280d3fae\n']]),
+    ('placeholder',
+     'any',
+     'partition-type-uuid = %PARTITION_TYPE%\n',
+     []),
     ]
 
 
@@ -619,6 +658,10 @@ SizeNotation = [
      'offset = 0x100000\n',
      [['any:1: use 1M instead of 0x100000 (url#writing-genimage-cfg)',
        'offset = 0x100000\n']]),
+    ('placeholder',
+     'any',
+     'size = %ROOTFS_SIZE%\n',
+     []),
     ]
 
 
